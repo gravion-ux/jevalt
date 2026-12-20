@@ -1,5 +1,25 @@
 # Changelog
 
+## [0.4.0](https://github.com/mertkayacs/jevalt/compare/v0.3.0...v0.4.0) (2026-12-20)
+
+
+### Features
+
+* add --revision option to pin Hub downloads ([#48](https://github.com/mertkayacs/jevalt/issues/48)) ([454f499](https://github.com/mertkayacs/jevalt/commit/454f499b56f9a32990d3c71a9480cdd53c7a564f))
+* **cli:** add --compact to single-request ask ([#50](https://github.com/mertkayacs/jevalt/issues/50)) ([b2c57c8](https://github.com/mertkayacs/jevalt/commit/b2c57c858321c939e8489017fe9245248990a052))
+
+
+### Bug Fixes
+
+* **cli:** refuse serve ports outside 1 to 65535 before the model loads ([#46](https://github.com/mertkayacs/jevalt/issues/46)) ([a5a2043](https://github.com/mertkayacs/jevalt/commit/a5a204386d6069c34e03f0a0a5ab740b2ecae1d5))
+* **cli:** use the full model repository for the hf backend ([#47](https://github.com/mertkayacs/jevalt/issues/47)) ([d990799](https://github.com/mertkayacs/jevalt/commit/d990799672b97dd899b8e1ffcf77abfe6102f622))
+
+
+### Documentation
+
+* **api:** document timing_ms, reasoning_mode and reasoned_fields ([#45](https://github.com/mertkayacs/jevalt/issues/45)) ([bfab1eb](https://github.com/mertkayacs/jevalt/commit/bfab1eb5d92e84149c7712c91d4239d57d2c96a2))
+* **contributing:** welcome big pull requests ([0b6efce](https://github.com/mertkayacs/jevalt/commit/0b6efceff9dc707981370b0aa2de07c09ffd26e5))
+
 ## [0.3.0](https://github.com/mertkayacs/jevalt/compare/v0.2.0...v0.3.0) (2026-12-17)
 
 
